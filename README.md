@@ -32,6 +32,10 @@
   > 
   > magnet:?xt=urn:btih:38991e4880df24fb00645aa5100be440afaaf715&dn=zh-cn_windows_11_business_editions_version_26h1_updated_june_2026_x64_dvd_4759e6b0.iso&xl=8112902144
 
+- Win11 26H2 新系统免登录进入系统：
+  > 使用官网下载的 ISO 镜像系统安装，只需一点，选择“个人账户”时必须要登录，选择“学校、组织账户”就可免登录进入系统。
+  > 也可以使用 rufus 制作 U 盘启动器来免登录。
+
 - Win11 学习激活：
   > https://github.com/zbezj/HEU_KMS_Activator/releases
   > 
